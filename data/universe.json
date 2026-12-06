@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T16:27:43.535Z",
+  "generatedAt": "2026-12-06T16:28:37.517Z",
   "source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "note": "S&P 500 membership is proprietary; this list is community-maintained. CIKs are taken from SEC, not from the source CSV.",
   "count": 503,
