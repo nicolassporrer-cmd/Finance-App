@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:28:37.517Z",
+  "generatedAt": "2026-12-07T20:53:30.905Z",
   "source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "note": "S&P 500 membership is proprietary; this list is community-maintained. CIKs are taken from SEC, not from the source CSV.",
   "count": 503,
@@ -131,15 +131,6 @@
       "sector": "Utilities",
       "subIndustry": "Electric Utilities",
       "cik": "0000004904"
-    },
-    {
-      "ticker": "AES",
-      "rawTicker": "AES",
-      "name": "AES CORP",
-      "listName": "AES Corporation",
-      "sector": "Utilities",
-      "subIndustry": "Independent Power Producers & Energy Traders",
-      "cik": "0000874761"
     },
     {
       "ticker": "AFL",
@@ -3517,6 +3508,15 @@
       "cik": "0000720005"
     },
     {
+      "ticker": "RKT",
+      "rawTicker": "RKT",
+      "name": "Rocket Companies, Inc.",
+      "listName": "Rocket Companies",
+      "sector": "Financials",
+      "subIndustry": "Commercial & Residential Mortgage Finance",
+      "cik": "0001805284"
+    },
+    {
       "ticker": "RL",
       "rawTicker": "RL",
       "name": "RALPH LAUREN CORP",
@@ -3668,6 +3668,15 @@
       "sector": "Information Technology",
       "subIndustry": "Technology Hardware, Storage & Peripherals",
       "cik": "0001375365"
+    },
+    {
+      "ticker": "SN",
+      "rawTicker": "SN",
+      "name": "SharkNinja, Inc.",
+      "listName": "SharkNinja",
+      "sector": "Consumer Discretionary",
+      "subIndustry": "Household Appliances",
+      "cik": "0001957132"
     },
     {
       "ticker": "SNA",
@@ -3866,15 +3875,6 @@
       "sector": "Information Technology",
       "subIndustry": "Electronic Equipment & Instruments",
       "cik": "0001094285"
-    },
-    {
-      "ticker": "TECH",
-      "rawTicker": "TECH",
-      "name": "BIO-TECHNE Corp",
-      "listName": "Bio-Techne",
-      "sector": "Health Care",
-      "subIndustry": "Life Sciences Tools & Services",
-      "cik": "0000842023"
     },
     {
       "ticker": "TEL",

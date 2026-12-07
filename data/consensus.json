@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:52:43.249Z",
+  "generatedAt": "2026-12-07T21:18:05.101Z",
   "available": true,
   "targetsFetched": false,
   "problems": [],
@@ -727,58 +727,6 @@
           "sell": 0,
           "strongSell": 0,
           "total": 29
-        }
-      ],
-      "target": null,
-      "targetUnavailable": true
-    },
-    {
-      "ticker": "AES",
-      "latest": {
-        "period": "2026-12-01",
-        "strongBuy": 0,
-        "buy": 0,
-        "hold": 8,
-        "sell": 4,
-        "strongSell": 1,
-        "total": 13
-      },
-      "history": [
-        {
-          "period": "2026-09-01",
-          "strongBuy": 0,
-          "buy": 0,
-          "hold": 13,
-          "sell": 4,
-          "strongSell": 1,
-          "total": 18
-        },
-        {
-          "period": "2026-10-01",
-          "strongBuy": 0,
-          "buy": 0,
-          "hold": 12,
-          "sell": 4,
-          "strongSell": 1,
-          "total": 17
-        },
-        {
-          "period": "2026-11-01",
-          "strongBuy": 0,
-          "buy": 0,
-          "hold": 9,
-          "sell": 4,
-          "strongSell": 1,
-          "total": 14
-        },
-        {
-          "period": "2026-12-01",
-          "strongBuy": 0,
-          "buy": 0,
-          "hold": 8,
-          "sell": 4,
-          "strongSell": 1,
-          "total": 13
         }
       ],
       "target": null,
@@ -20285,6 +20233,58 @@
       "targetUnavailable": true
     },
     {
+      "ticker": "RKT",
+      "latest": {
+        "period": "2026-12-01",
+        "strongBuy": 4,
+        "buy": 7,
+        "hold": 9,
+        "sell": 0,
+        "strongSell": 0,
+        "total": 20
+      },
+      "history": [
+        {
+          "period": "2026-09-01",
+          "strongBuy": 5,
+          "buy": 7,
+          "hold": 10,
+          "sell": 0,
+          "strongSell": 0,
+          "total": 22
+        },
+        {
+          "period": "2026-10-01",
+          "strongBuy": 5,
+          "buy": 7,
+          "hold": 9,
+          "sell": 0,
+          "strongSell": 0,
+          "total": 21
+        },
+        {
+          "period": "2026-11-01",
+          "strongBuy": 5,
+          "buy": 7,
+          "hold": 9,
+          "sell": 0,
+          "strongSell": 0,
+          "total": 21
+        },
+        {
+          "period": "2026-12-01",
+          "strongBuy": 4,
+          "buy": 7,
+          "hold": 9,
+          "sell": 0,
+          "strongSell": 0,
+          "total": 20
+        }
+      ],
+      "target": null,
+      "targetUnavailable": true
+    },
+    {
       "ticker": "RL",
       "latest": {
         "period": "2026-12-01",
@@ -21163,6 +21163,58 @@
           "sell": 4,
           "strongSell": 3,
           "total": 25
+        }
+      ],
+      "target": null,
+      "targetUnavailable": true
+    },
+    {
+      "ticker": "SN",
+      "latest": {
+        "period": "2026-12-01",
+        "strongBuy": 10,
+        "buy": 13,
+        "hold": 1,
+        "sell": 0,
+        "strongSell": 0,
+        "total": 24
+      },
+      "history": [
+        {
+          "period": "2026-09-01",
+          "strongBuy": 8,
+          "buy": 13,
+          "hold": 1,
+          "sell": 0,
+          "strongSell": 0,
+          "total": 22
+        },
+        {
+          "period": "2026-10-01",
+          "strongBuy": 8,
+          "buy": 13,
+          "hold": 1,
+          "sell": 0,
+          "strongSell": 0,
+          "total": 22
+        },
+        {
+          "period": "2026-11-01",
+          "strongBuy": 8,
+          "buy": 13,
+          "hold": 1,
+          "sell": 0,
+          "strongSell": 0,
+          "total": 22
+        },
+        {
+          "period": "2026-12-01",
+          "strongBuy": 10,
+          "buy": 13,
+          "hold": 1,
+          "sell": 0,
+          "strongSell": 0,
+          "total": 24
         }
       ],
       "target": null,
@@ -22307,58 +22359,6 @@
           "sell": 0,
           "strongSell": 0,
           "total": 18
-        }
-      ],
-      "target": null,
-      "targetUnavailable": true
-    },
-    {
-      "ticker": "TECH",
-      "latest": {
-        "period": "2026-12-01",
-        "strongBuy": 0,
-        "buy": 0,
-        "hold": 15,
-        "sell": 1,
-        "strongSell": 3,
-        "total": 19
-      },
-      "history": [
-        {
-          "period": "2026-09-01",
-          "strongBuy": 3,
-          "buy": 4,
-          "hold": 15,
-          "sell": 0,
-          "strongSell": 0,
-          "total": 22
-        },
-        {
-          "period": "2026-10-01",
-          "strongBuy": 3,
-          "buy": 3,
-          "hold": 14,
-          "sell": 0,
-          "strongSell": 0,
-          "total": 20
-        },
-        {
-          "period": "2026-11-01",
-          "strongBuy": 0,
-          "buy": 0,
-          "hold": 15,
-          "sell": 1,
-          "strongSell": 3,
-          "total": 19
-        },
-        {
-          "period": "2026-12-01",
-          "strongBuy": 0,
-          "buy": 0,
-          "hold": 15,
-          "sell": 1,
-          "strongSell": 3,
-          "total": 19
         }
       ],
       "target": null,
