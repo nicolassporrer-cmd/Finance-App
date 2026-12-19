@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-12-18T14:06:19.941Z",
+  "generatedAt": "2026-12-19T13:24:52.579Z",
   "source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "note": "S&P 500 membership is proprietary; this list is community-maintained. CIKs are taken from SEC, not from the source CSV.",
   "count": 503,
   "unresolved": [],
-  "mismatched": [],
+  "mismatched": [
+    {
+      "ticker": "SYY",
+      "csv": "96021",
+      "sec": "2134688"
+    }
+  ],
   "companies": [
     {
       "ticker": "A",
@@ -3843,11 +3849,11 @@
     {
       "ticker": "SYY",
       "rawTicker": "SYY",
-      "name": "SYSCO CORP",
+      "name": "Sysco Holdings Corp",
       "listName": "Sysco",
       "sector": "Consumer Staples",
       "subIndustry": "Food Distributors",
-      "cik": "0000096021"
+      "cik": "0002134688"
     },
     {
       "ticker": "T",
@@ -4167,7 +4173,7 @@
     {
       "ticker": "USB",
       "rawTicker": "USB",
-      "name": "US BANCORP DE",
+      "name": "US BANCORP \\DE\\",
       "listName": "U.S. Bancorp",
       "sector": "Financials",
       "subIndustry": "Diversified Banks",
