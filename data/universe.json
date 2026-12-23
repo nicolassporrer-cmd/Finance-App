@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:07:54.060Z",
+  "generatedAt": "2026-12-23T14:59:29.527Z",
   "source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "note": "S&P 500 membership is proprietary; this list is community-maintained. CIKs are taken from SEC, not from the source CSV.",
   "count": 503,
@@ -371,15 +371,6 @@
       "sector": "Consumer Discretionary",
       "subIndustry": "Automotive Parts & Equipment",
       "cik": "0001521332"
-    },
-    {
-      "ticker": "ARE",
-      "rawTicker": "ARE",
-      "name": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
-      "listName": "Alexandria Real Estate Equities",
-      "sector": "Real Estate",
-      "subIndustry": "Office REITs",
-      "cik": "0001035443"
     },
     {
       "ticker": "ARES",
@@ -2551,6 +2542,15 @@
       "cik": "0000936468"
     },
     {
+      "ticker": "LNG",
+      "rawTicker": "LNG",
+      "name": "Cheniere Energy, Inc.",
+      "listName": "Cheniere Energy",
+      "sector": "Energy",
+      "subIndustry": "Oil & Gas Storage & Transportation",
+      "cik": "0000003570"
+    },
+    {
       "ticker": "LNT",
       "rawTicker": "LNT",
       "name": "ALLIANT ENERGY CORP",
@@ -2783,15 +2783,6 @@
       "sector": "Consumer Staples",
       "subIndustry": "Tobacco",
       "cik": "0000764180"
-    },
-    {
-      "ticker": "MOS",
-      "rawTicker": "MOS",
-      "name": "MOSAIC CO",
-      "listName": "Mosaic Company (The)",
-      "sector": "Materials",
-      "subIndustry": "Fertilizers & Agricultural Chemicals",
-      "cik": "0001285785"
     },
     {
       "ticker": "MPC",
@@ -3539,6 +3530,15 @@
       "sector": "Health Care",
       "subIndustry": "Health Care Equipment",
       "cik": "0000943819"
+    },
+    {
+      "ticker": "ROIV",
+      "rawTicker": "ROIV",
+      "name": "Roivant Sciences Ltd.",
+      "listName": "Roivant Sciences",
+      "sector": "Health Care",
+      "subIndustry": "Biotechnology",
+      "cik": "0001635088"
     },
     {
       "ticker": "ROK",

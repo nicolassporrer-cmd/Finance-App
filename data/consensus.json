@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:32:49.920Z",
+  "generatedAt": "2026-12-23T15:24:11.746Z",
   "available": true,
   "targetsFetched": false,
   "problems": [],
@@ -2079,58 +2079,6 @@
           "sell": 0,
           "strongSell": 0,
           "total": 29
-        }
-      ],
-      "target": null,
-      "targetUnavailable": true
-    },
-    {
-      "ticker": "ARE",
-      "latest": {
-        "period": "2026-12-01",
-        "strongBuy": 0,
-        "buy": 2,
-        "hold": 12,
-        "sell": 9,
-        "strongSell": 1,
-        "total": 24
-      },
-      "history": [
-        {
-          "period": "2026-09-01",
-          "strongBuy": 0,
-          "buy": 3,
-          "hold": 14,
-          "sell": 7,
-          "strongSell": 1,
-          "total": 25
-        },
-        {
-          "period": "2026-10-01",
-          "strongBuy": 0,
-          "buy": 2,
-          "hold": 13,
-          "sell": 8,
-          "strongSell": 1,
-          "total": 24
-        },
-        {
-          "period": "2026-11-01",
-          "strongBuy": 0,
-          "buy": 2,
-          "hold": 12,
-          "sell": 9,
-          "strongSell": 1,
-          "total": 24
-        },
-        {
-          "period": "2026-12-01",
-          "strongBuy": 0,
-          "buy": 2,
-          "hold": 12,
-          "sell": 9,
-          "strongSell": 1,
-          "total": 24
         }
       ],
       "target": null,
@@ -14669,6 +14617,58 @@
       "targetUnavailable": true
     },
     {
+      "ticker": "LNG",
+      "latest": {
+        "period": "2026-12-01",
+        "strongBuy": 8,
+        "buy": 15,
+        "hold": 4,
+        "sell": 0,
+        "strongSell": 0,
+        "total": 27
+      },
+      "history": [
+        {
+          "period": "2026-09-01",
+          "strongBuy": 10,
+          "buy": 16,
+          "hold": 2,
+          "sell": 0,
+          "strongSell": 0,
+          "total": 28
+        },
+        {
+          "period": "2026-10-01",
+          "strongBuy": 10,
+          "buy": 16,
+          "hold": 2,
+          "sell": 0,
+          "strongSell": 0,
+          "total": 28
+        },
+        {
+          "period": "2026-11-01",
+          "strongBuy": 9,
+          "buy": 16,
+          "hold": 2,
+          "sell": 0,
+          "strongSell": 0,
+          "total": 27
+        },
+        {
+          "period": "2026-12-01",
+          "strongBuy": 8,
+          "buy": 15,
+          "hold": 4,
+          "sell": 0,
+          "strongSell": 0,
+          "total": 27
+        }
+      ],
+      "target": null,
+      "targetUnavailable": true
+    },
+    {
       "ticker": "LNT",
       "latest": {
         "period": "2026-12-01",
@@ -16015,58 +16015,6 @@
           "sell": 0,
           "strongSell": 1,
           "total": 21
-        }
-      ],
-      "target": null,
-      "targetUnavailable": true
-    },
-    {
-      "ticker": "MOS",
-      "latest": {
-        "period": "2026-12-01",
-        "strongBuy": 2,
-        "buy": 8,
-        "hold": 13,
-        "sell": 2,
-        "strongSell": 0,
-        "total": 25
-      },
-      "history": [
-        {
-          "period": "2026-09-01",
-          "strongBuy": 2,
-          "buy": 9,
-          "hold": 12,
-          "sell": 2,
-          "strongSell": 0,
-          "total": 25
-        },
-        {
-          "period": "2026-10-01",
-          "strongBuy": 2,
-          "buy": 9,
-          "hold": 12,
-          "sell": 2,
-          "strongSell": 0,
-          "total": 25
-        },
-        {
-          "period": "2026-11-01",
-          "strongBuy": 2,
-          "buy": 8,
-          "hold": 13,
-          "sell": 2,
-          "strongSell": 0,
-          "total": 25
-        },
-        {
-          "period": "2026-12-01",
-          "strongBuy": 2,
-          "buy": 8,
-          "hold": 13,
-          "sell": 2,
-          "strongSell": 0,
-          "total": 25
         }
       ],
       "target": null,
@@ -20383,6 +20331,58 @@
           "sell": 1,
           "strongSell": 1,
           "total": 27
+        }
+      ],
+      "target": null,
+      "targetUnavailable": true
+    },
+    {
+      "ticker": "ROIV",
+      "latest": {
+        "period": "2026-12-01",
+        "strongBuy": 9,
+        "buy": 8,
+        "hold": 3,
+        "sell": 0,
+        "strongSell": 0,
+        "total": 20
+      },
+      "history": [
+        {
+          "period": "2026-09-01",
+          "strongBuy": 8,
+          "buy": 9,
+          "hold": 2,
+          "sell": 0,
+          "strongSell": 0,
+          "total": 19
+        },
+        {
+          "period": "2026-10-01",
+          "strongBuy": 9,
+          "buy": 9,
+          "hold": 2,
+          "sell": 0,
+          "strongSell": 0,
+          "total": 20
+        },
+        {
+          "period": "2026-11-01",
+          "strongBuy": 9,
+          "buy": 8,
+          "hold": 3,
+          "sell": 0,
+          "strongSell": 0,
+          "total": 20
+        },
+        {
+          "period": "2026-12-01",
+          "strongBuy": 9,
+          "buy": 8,
+          "hold": 3,
+          "sell": 0,
+          "strongSell": 0,
+          "total": 20
         }
       ],
       "target": null,
